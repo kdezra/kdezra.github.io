@@ -1,5 +1,21 @@
-User-agent: *
+# robots.txt made with The Crawler Zoo
+# https://crawlerzoo.com/robots-txt-generator?b=gptbot,claudebot,ccbot,google-extended,applebot-extended,bytespider,meta-externalagent,cohere,ai2bot,diffbot
+#
+# Blocked: GPTBot (OpenAI), ClaudeBot (Anthropic), CCBot (Common Crawl), Google-Extended (Google), Applebot-Extended (Apple), Bytespider (ByteDance), Meta-ExternalAgent (Meta), cohere-ai (Cohere), AI2Bot (Allen Institute for AI), Diffbot (Diffbot)
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: AI2Bot
+User-agent: Diffbot
 Disallow: /
 
-User-Agent: DuckDuckBot
-Disallow: 
+# Everyone else may read the whole site.
+User-agent: *
+Allow: /
